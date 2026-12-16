@@ -13,13 +13,13 @@ Ingeniero de Sistemas y Desarrollador Web Full-Stack con más de 10 años de exp
 
 ## Habilidades técnicas principales
 
-- **Backend:** Laravel, PHP, REST APIs, MySQL, PostgreSQL, SQL Server, Java
+- **Backend:** Laravel, PHP, REST APIs, MySQL, PostgreSQL, SQL Server
 - **Frontend:** React, Next.js, Vue 3, TypeScript, JavaScript, Tailwind CSS, Astro
 - **Arquitectura:** SaaS, Multi-tenant, Arquitecturas escalables, E-commerce, CRM
 - **Producto y UX:** Gestión de proyectos web, Wireframing, Análisis de requisitos, Diseño responsive
 - **Soft skills:** Liderazgo técnico, Comunicación con stakeholders, Pensamiento de producto, Resolución de problemas, Orientación a datos
 - **Automatización:** LLM Integrations, Multi-Agent Systems, OpenRouter, n8n, WhatsApp Automation
-- **DevOps y cloud:** Docker, Git, GitHub Actions, CI/CD, Linux, Ubuntu, AWS, Google Cloud, Hetzner, Cloudways, Hostinger, Cloudflare, Coolify
+- **DevOps y cloud:** Docker, Git, GitHub Actions, CI/CD, Linux, Ubuntu, Hetzner, Cloudways, Hostinger, Cloudflare, Coolify
 - **CMS y email:** WordPress, WooCommerce, Elementor, Divi, Custom Plugins, Mailchimp, Brevo, Resend
 - **Complementarias:** Web3, EVM, Solana, DApps, GA4, Google Tag Manager, Looker Studio, Google Ads, Meta Ads, Figma
 
@@ -27,26 +27,23 @@ Ingeniero de Sistemas y Desarrollador Web Full-Stack con más de 10 años de exp
 
 ### Desarrollador Full-Stack independiente
 **Remoto** · Mar. 2021 – Actual
-- **AgendaCEA:** SaaS multiempresa para escuelas de conducción en Colombia con más de 1.000 usuarios activos. Backend (Laravel, PostgreSQL), frontend en React, pagos recurrentes con Wompi y CI/CD con GitHub Actions y Docker sobre Hetzner y Coolify.
-- **Agentia:** CRM multiempresa que atiende leads por WhatsApp con agentes de IA y modelos de lenguaje, con integraciones a WooCommerce y Wasi. Hoy lo usan 5 empresas.
+- **[AgendaCEA](https://agendacea.linkcars.co/):** SaaS multiempresa para escuelas de conducción en Colombia con más de 1.000 usuarios activos. Backend (Laravel, PostgreSQL), frontend en React, pagos recurrentes con Wompi y CI/CD con GitHub Actions y Docker sobre Hetzner y Coolify.
+- **[Agentia](https://clouwe.com/agentia):** CRM multiempresa que atiende leads por WhatsApp con agentes de IA y modelos de lenguaje, con integraciones a WooCommerce y Wasi. Hoy lo usan 5 empresas.
 - **Editorial Summa:** plataforma LMS construida desde cero para un grupo editorial de preparación para las pruebas Saber 11. Cliente desde 2020.
 - **Pumplabs (mar. 2021 – may. 2026):** más de 700 landings y sitios de conversión para proyectos cripto, incluidas DApps Web3 en EVM y Solana.
 - **Integraciones para clientes:** implementación de AgendaCEA y Agentia en Autocountry; implementación de Agentia para soporte y ventas por WhatsApp en Multitintas, y desarrollo y mantenimiento de su tienda WordPress/WooCommerce.
 
 ### Desarrollador Front-End
 **Atrianna** · Abr. 2022 – Jun. 2022 · Contrato a término corto
-- Desarrollé interfaces de usuario y funcionalidades front-end.
+- Rediseñé el sitio web y la interfaz del software propio de Atrianna.
 
 ### Chief Development Officer
 **Five Vertex** · Ene. 2020 – Mar. 2021
-- Lideré el área de desarrollo web, establecí estándares técnicos y coordiné entregas con los equipos de marketing y analítica.
+- Lideré el área de desarrollo web en un equipo de 4 desarrolladores, establecí estándares técnicos y coordiné entregas con los equipos de marketing y analítica.
 
-### Desarrollador Web
+### Desarrollador Web independiente
 **Safaryweb** · Ene. 2015 – Dic. 2019
 - Entregué más de 50 proyectos full-stack de e-commerce y sitios corporativos, desde UX/UI hasta el despliegue en producción.
-
-### Desarrollador Visual FoxPro
-**Avances Software** · May. 2015 – Jun. 2015 · Práctica SENA
 
 ## Formación académica
 
