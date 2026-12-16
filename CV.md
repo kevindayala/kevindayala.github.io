@@ -1,6 +1,6 @@
 # Kevin Stiven Ayala Valdivieso
 
-**Desarrollador Web Full-Stack | Laravel, React, PHP**
+**Desarrollador Full-Stack | Laravel · React/Next.js · Vue 3 · TypeScript · IA**
 
 Bucaramanga, Colombia · [+57 316 394 2459](tel:+573163942459) · [kevindayala@gmail.com](mailto:kevindayala@gmail.com)
 [kevindayala.github.io](https://kevindayala.github.io/) · [github.com/kevindayala](https://github.com/kevindayala) · [linkedin.com/in/kevin--ayala](https://linkedin.com/in/kevin--ayala)
@@ -25,27 +25,20 @@ Ingeniero de Sistemas y Desarrollador Web Full-Stack con más de 10 años de exp
 
 ## Experiencia profesional
 
-### Desarrollador Full-Stack
-**Consultoría independiente para clientes** · Sept. 2015 – Presente
-- Colaboré con el equipo de Clouwehub en el desarrollo de un CRM inteligente que atiende leads por WhatsApp mediante arquitectura multiagente e integración de LLMs.
-- Implementé funcionalidades full-stack y automatización de flujos impulsada por IA en proyectos de distintos clientes.
-
-### Desarrollador Full-Stack
-**Linkcars — AgendaCEA** · Dic. 2025 – Jul. 2026
-- Desarrollé AgendaCEA, plataforma SaaS multi-tenant para autoescuelas, cubriendo backend, frontend, CI/CD y despliegue con Docker.
-- Diseñé la arquitectura de la aplicación y los flujos de despliegue para producción.
-
-### Desarrollador Web
-**Pumplabs** · Ago. 2021 – May. 2026
-- Entregué más de 700 sitios web para el sector crypto, incluyendo proyectos Web3 y landings de alta conversión.
-- Desarrollé y desplegué experiencias web responsive utilizando múltiples stacks tecnológicos.
+### Desarrollador Full-Stack independiente
+**Remoto** · Mar. 2021 – Actual
+- **AgendaCEA:** SaaS multiempresa para escuelas de conducción en Colombia con más de 1.000 usuarios activos. Backend (Laravel, PostgreSQL), frontend en React, pagos recurrentes con Wompi y CI/CD con GitHub Actions y Docker sobre Hetzner y Coolify.
+- **Agentia (antes Clouwehub):** CRM multiempresa que atiende leads por WhatsApp con agentes de IA y modelos de lenguaje, con integraciones a WooCommerce y Wasi. Hoy lo usan 5 empresas.
+- **Editorial Summa:** plataforma LMS construida desde cero para un grupo editorial de preparación para las pruebas Saber 11. Cliente desde 2020.
+- **Pumplabs (mar. 2021 – may. 2026):** más de 700 landings y sitios de conversión para proyectos cripto, incluidas DApps Web3 en EVM y Solana.
+- **Integraciones para clientes:** implementación de AgendaCEA y Agentia en Autocountry; desarrollo y mantenimiento de la tienda WordPress/WooCommerce de Multitintas.
 
 ### Desarrollador Front-End
-**Atrianna** · Abr. 2022 – Jun. 2022
+**Atrianna** · Abr. 2022 – Jun. 2022 · Contrato a término corto
 - Desarrollé interfaces de usuario y funcionalidades front-end.
 
 ### Chief Development Officer
-**Five Vertex** · Ene. 2020 – Abr. 2022
+**Five Vertex** · Ene. 2020 – Mar. 2021
 - Lideré el área de desarrollo web, establecí estándares técnicos y coordiné entregas con los equipos de marketing y analítica.
 
 ### Desarrollador Web
@@ -54,7 +47,7 @@ Ingeniero de Sistemas y Desarrollador Web Full-Stack con más de 10 años de exp
 
 ## Formación académica
 
-- **Ingeniería de Sistemas** — Universidad Uniciencia · 2018–2020
+- **Ingeniería de Sistemas** — Universidad Uniciencia · 2018–2019 (grado 2020)
 - **Tecnología en Servicios Informáticos** — FITEC · 2016–2018
 - **Análisis y Desarrollo de Sistemas** — FITEC/SENA · 2014–2015
 
@@ -62,4 +55,4 @@ Ingeniero de Sistemas y Desarrollador Web Full-Stack con más de 10 años de exp
 
 Desarrollo Blockchain y Web3 — Platzi (2021) | Marketing digital y Ads — Platzi / Google (2021) | Analítica digital: GA4, Tag Manager, Looker (2021)
 
-**Idiomas:** Español (Nativo), Inglés (B2)
+**Idiomas:** Español (Nativo), Inglés (B1+)
