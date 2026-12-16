@@ -31,7 +31,7 @@ Ingeniero de Sistemas y Desarrollador Web Full-Stack con más de 10 años de exp
 - **Agentia:** CRM multiempresa que atiende leads por WhatsApp con agentes de IA y modelos de lenguaje, con integraciones a WooCommerce y Wasi. Hoy lo usan 5 empresas.
 - **Editorial Summa:** plataforma LMS construida desde cero para un grupo editorial de preparación para las pruebas Saber 11. Cliente desde 2020.
 - **Pumplabs (mar. 2021 – may. 2026):** más de 700 landings y sitios de conversión para proyectos cripto, incluidas DApps Web3 en EVM y Solana.
-- **Integraciones para clientes:** implementación de AgendaCEA y Agentia en Autocountry; desarrollo y mantenimiento de la tienda WordPress/WooCommerce de Multitintas.
+- **Integraciones para clientes:** implementación de AgendaCEA y Agentia en Autocountry; implementación de Agentia para soporte y ventas por WhatsApp en Multitintas, y desarrollo y mantenimiento de su tienda WordPress/WooCommerce.
 
 ### Desarrollador Front-End
 **Atrianna** · Abr. 2022 – Jun. 2022 · Contrato a término corto
