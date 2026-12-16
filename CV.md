@@ -2,7 +2,7 @@
 
 **Desarrollador Full-Stack | Laravel · React/Next.js · Vue 3 · TypeScript · IA**
 
-Bucaramanga, Colombia · [+57 316 394 2459](tel:+573163942459) · [kevindayala@gmail.com](mailto:kevindayala@gmail.com)
+Bucaramanga, Colombia · [kevindayala@gmail.com](mailto:kevindayala@gmail.com)
 [kevindayala.github.io](https://kevindayala.github.io/) · [github.com/kevindayala](https://github.com/kevindayala) · [linkedin.com/in/kevin--ayala](https://linkedin.com/in/kevin--ayala)
 
 ---
