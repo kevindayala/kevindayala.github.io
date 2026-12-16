@@ -45,6 +45,9 @@ Ingeniero de Sistemas y Desarrollador Web Full-Stack con más de 10 años de exp
 **Safaryweb** · Ene. 2015 – Dic. 2019
 - Entregué más de 50 proyectos full-stack de e-commerce y sitios corporativos, desde UX/UI hasta el despliegue en producción.
 
+### Desarrollador Visual FoxPro
+**Avances Software** · May. 2015 – [fin por confirmar] · Práctica SENA
+
 ## Formación académica
 
 - **Ingeniería de Sistemas** — Universidad Uniciencia · 2018–2019 (grado 2020)
