@@ -28,7 +28,7 @@ Ingeniero de Sistemas y Desarrollador Web Full-Stack con más de 10 años de exp
 ### Desarrollador Full-Stack independiente
 **Remoto** · Mar. 2021 – Actual
 - **AgendaCEA:** SaaS multiempresa para escuelas de conducción en Colombia con más de 1.000 usuarios activos. Backend (Laravel, PostgreSQL), frontend en React, pagos recurrentes con Wompi y CI/CD con GitHub Actions y Docker sobre Hetzner y Coolify.
-- **Agentia (antes Clouwehub):** CRM multiempresa que atiende leads por WhatsApp con agentes de IA y modelos de lenguaje, con integraciones a WooCommerce y Wasi. Hoy lo usan 5 empresas.
+- **Agentia:** CRM multiempresa que atiende leads por WhatsApp con agentes de IA y modelos de lenguaje, con integraciones a WooCommerce y Wasi. Hoy lo usan 5 empresas.
 - **Editorial Summa:** plataforma LMS construida desde cero para un grupo editorial de preparación para las pruebas Saber 11. Cliente desde 2020.
 - **Pumplabs (mar. 2021 – may. 2026):** más de 700 landings y sitios de conversión para proyectos cripto, incluidas DApps Web3 en EVM y Solana.
 - **Integraciones para clientes:** implementación de AgendaCEA y Agentia en Autocountry; desarrollo y mantenimiento de la tienda WordPress/WooCommerce de Multitintas.
