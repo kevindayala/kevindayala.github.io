@@ -13,7 +13,7 @@ Ingeniero de Sistemas y Desarrollador Web Full-Stack con más de 10 años de exp
 
 ## Habilidades técnicas principales
 
-- **Backend:** Laravel, PHP, REST APIs, MySQL, PostgreSQL, SQL Server
+- **Backend:** Laravel, PHP, Node.js, Go, REST APIs, MySQL, PostgreSQL, SQL Server
 - **Frontend:** React, Next.js, Vue 3, TypeScript, JavaScript, Tailwind CSS, Astro
 - **Arquitectura:** SaaS, Multi-tenant, Arquitecturas escalables, E-commerce, CRM
 - **Producto y UX:** Gestión de proyectos web, Wireframing, Análisis de requisitos, Diseño responsive
