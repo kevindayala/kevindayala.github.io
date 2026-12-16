@@ -46,7 +46,7 @@ Ingeniero de Sistemas y Desarrollador Web Full-Stack con más de 10 años de exp
 - Entregué más de 50 proyectos full-stack de e-commerce y sitios corporativos, desde UX/UI hasta el despliegue en producción.
 
 ### Desarrollador Visual FoxPro
-**Avances Software** · May. 2015 – [fin por confirmar] · Práctica SENA
+**Avances Software** · May. 2015 – Jun. 2015 · Práctica SENA
 
 ## Formación académica
 
