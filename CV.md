@@ -49,7 +49,7 @@ Ingeniero de Sistemas y Desarrollador Web Full-Stack con más de 10 años de exp
 
 - **Ingeniería de Sistemas** — Universidad Uniciencia · 2018–2019 (grado 2020)
 - **Tecnología en Servicios Informáticos** — FITEC · 2016–2018
-- **Análisis y Desarrollo de Sistemas** — FITEC/SENA · 2014–2015
+- **Análisis y Desarrollo de Sistemas de Información** — SENA · 2014–2015
 
 ## Formación complementaria e idiomas
 
