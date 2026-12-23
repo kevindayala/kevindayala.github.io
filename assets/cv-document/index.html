@@ -55,7 +55,7 @@ a{color:var(--gold);text-decoration:none}a:hover{color:#e0c295;text-decoration:u
    quede recortado por el overflow:hidden de .win */
 .right>.win{flex:0 0 auto}
 .block{padding:10px 15px}
-.row{display:flex;justify-content:space-between}.row .role{font-size:12.5px}.row .muted{font-size:11px}
+.row{display:flex;justify-content:space-between}.row .role{font-size:12.5px}.row .muted{font-size:11px}.row .muted{white-space:nowrap;flex-shrink:0;padding-left:10px}
 .edu-list,.course-list{display:flex;flex-direction:column;gap:5px}
 .chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
 .lang{display:flex;gap:26px;align-items:center}.lang-items{display:flex;gap:26px;font-size:12.5px}
@@ -204,6 +204,43 @@ body{background:#fff}
   };
   document.querySelectorAll('.addr').forEach((el) => {
     if (paths[el.textContent]) el.textContent = paths[el.textContent];
+  });
+})();
+</script>
+<script>
+// ?pdf=1: dibuja las etiquetas decorativas de las barras (.addr) como imagen,
+// para que no entren en la capa de texto del PDF.
+(() => {
+  if (new URLSearchParams(location.search).get('pdf') !== '1') return;
+  document.fonts.ready.then(() => {
+    document.querySelectorAll('.addr').forEach((el) => {
+      const cs = getComputedStyle(el);
+      const text = el.textContent;
+      const scale = 4;
+      const ctx = document.createElement('canvas').getContext('2d');
+      const font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+      ctx.font = font;
+      const ls = parseFloat(cs.letterSpacing) || 0;
+      const w = Math.ceil(ctx.measureText(text).width + ls * text.length);
+      const h = Math.ceil(parseFloat(cs.lineHeight) || parseFloat(cs.fontSize) * 1.25);
+      const c = document.createElement('canvas');
+      c.width = w * scale; c.height = h * scale;
+      const g = c.getContext('2d');
+      g.scale(scale, scale);
+      g.font = font;
+      if ('letterSpacing' in g) g.letterSpacing = cs.letterSpacing;
+      g.fillStyle = cs.color;
+      g.textBaseline = 'middle';
+      g.fillText(text, 0, h / 2);
+      const img = new Image();
+      img.src = c.toDataURL('image/png');
+      img.alt = '';
+      img.width = w; img.height = h;
+      img.style.display = 'block';
+      el.textContent = '';
+      el.appendChild(img);
+    });
+    document.body.dataset.pdfReady = '1';
   });
 })();
 </script>
