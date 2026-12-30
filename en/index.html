@@ -727,10 +727,10 @@
         <p>A Clouwe product. I worked on its full-stack development. <a href="https://clouwe.com/agentia" target="_blank" rel="noopener noreferrer">clouwe.com/agentia</a></p>
         <p>A B2B platform where companies manage sales and support over WhatsApp, with an AI agent that replies, sells, and escalates to a human when needed.</p>
         <h3>Architecture</h3>
-        <p>Laravel 13, Inertia, React 19, and TypeScript. PostgreSQL with vector search, Redis, and real-time WebSockets. Multi-tenancy with a separate database per client. Around 700 automated tests, CI/CD with GitHub Actions, and Docker containers.</p>
+        <p>Laravel, Inertia, React, and TypeScript. PostgreSQL, Redis, and real-time messaging. Multi-tenant architecture, automated tests, CI/CD with GitHub Actions, and Docker containers.</p>
         <h3>Key features</h3>
         <ul>
-          <li>AI agent with RAG over the catalog and knowledge base, with guardrails against prompt injection and per-client cost control.</li>
+          <li>AI agent that answers using each company's catalog and knowledge base.</li>
           <li>Real-time conversational inbox that unifies WhatsApp and a web widget.</li>
           <li>Full CRM: Kanban-style pipeline, dynamic lead scoring, and deduplicated contacts.</li>
           <li>Support tickets and an appointment calendar with external sync.</li>
@@ -750,19 +750,19 @@
       </div>
       <div data-body>
         <p><a href="https://agendacea.linkcars.co/" target="_blank" rel="noopener noreferrer">agendacea.linkcars.co</a></p>
-        <p>1,000+ active users. An academic and operations management system with per-client data isolation (an independent database per tenant), three user portals, and automated container deployment.</p>
+        <p>1,000+ active users. A multi-tenant academic and operations management system with three user portals and automated container deployment.</p>
         <h3>Stack</h3>
-        <p>Laravel 11 (PHP 8.3), React 19 and Vite, PostgreSQL, Tailwind CSS, Docker, and CI/CD with GitHub Actions.</p>
+        <p>Laravel (PHP), React and Vite, PostgreSQL, Tailwind CSS, Docker, and CI/CD with GitHub Actions.</p>
         <h3>Key features</h3>
         <ul>
-          <li>Multi-tenant architecture with an isolated database per client and automatic migrations on container startup.</li>
-          <li>Three portals (admin, instructor, and student) with tokens and permissions per module and per location.</li>
-          <li>Scheduling engine: available time slots, conflict validation (instructor, vehicle, classroom, student), load limits, and database locks to prevent double bookings.</li>
+          <li>Multi-tenant architecture with each client's data kept separate.</li>
+          <li>Three portals (admin, instructor, and student) with permissions per module and per location.</li>
+          <li>Scheduling engine: available time slots, conflict validation (instructor, vehicle, classroom, student), load limits, and double-booking prevention.</li>
           <li>Recurring or date-based availability, time-slot blocks, and minimum booking notice in business hours per location.</li>
           <li>Per-client business rules: booking and cancellation policies, no-show penalties, balance-based suspension, and approval workflows.</li>
           <li>Academic module: theory and practical courses, recurring classes, exams with multiple attempts, and configurable rescheduling.</li>
           <li>Billing and reporting: services, packages, promotional pricing, payments, and financial reports.</li>
-          <li>Superadmin: client onboarding, migration monitoring, centralized error tracking, and temporary support sessions.</li>
+          <li>Admin panel for client onboarding and support.</li>
           <li>Quality: ~150 automated tests, production monitoring, and a first-run setup wizard.</li>
         </ul>
       </div>

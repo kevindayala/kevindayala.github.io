@@ -727,10 +727,10 @@
         <p>Producto de Clouwe. Participé en su desarrollo full-stack. <a href="https://clouwe.com/agentia" target="_blank" rel="noopener noreferrer">clouwe.com/agentia</a></p>
         <p>Plataforma B2B donde las empresas gestionan ventas y soporte por WhatsApp, con un agente de IA que responde, vende y escala a un humano cuando hace falta.</p>
         <h3>Arquitectura</h3>
-        <p>Laravel 13, Inertia, React 19 y TypeScript. PostgreSQL con búsqueda vectorial, Redis y WebSockets en tiempo real. Multi-tenancy con base de datos separada por cliente. Alrededor de 700 tests automatizados, CI/CD con GitHub Actions y contenedores Docker.</p>
+        <p>Laravel, Inertia, React y TypeScript. PostgreSQL, Redis y comunicación en tiempo real. Arquitectura multiempresa, pruebas automatizadas, CI/CD con GitHub Actions y contenedores Docker.</p>
         <h3>Funcionalidad clave</h3>
         <ul>
-          <li>Agente de IA con RAG sobre catálogo y base de conocimiento, con guardas contra inyección de prompts y control de costos por cliente.</li>
+          <li>Agente de IA que responde con la información del catálogo y la base de conocimiento de cada empresa.</li>
           <li>Inbox conversacional en tiempo real que unifica WhatsApp y widget web.</li>
           <li>CRM completo: pipeline tipo Kanban, lead scoring dinámico y contactos con deduplicación.</li>
           <li>Tickets de soporte y calendario de citas con sincronización externa.</li>
@@ -750,19 +750,19 @@
       </div>
       <div data-body>
         <p><a href="https://agendacea.linkcars.co/" target="_blank" rel="noopener noreferrer">agendacea.linkcars.co</a></p>
-        <p>Más de 1.000 usuarios activos. Sistema de gestión académica y operativa con aislamiento de datos por cliente (base independiente por tenant), tres portales de usuario y despliegue automatizado con contenedores.</p>
+        <p>Más de 1.000 usuarios activos. Sistema de gestión académica y operativa multiempresa, con tres portales de usuario y despliegue automatizado con contenedores.</p>
         <h3>Stack</h3>
-        <p>Laravel 11 (PHP 8.3), React 19 y Vite, PostgreSQL, Tailwind CSS, Docker y CI/CD con GitHub Actions.</p>
+        <p>Laravel (PHP), React y Vite, PostgreSQL, Tailwind CSS, Docker y CI/CD con GitHub Actions.</p>
         <h3>Features principales</h3>
         <ul>
-          <li>Arquitectura multi-tenant con base aislada por cliente y migraciones automáticas al arrancar el contenedor.</li>
-          <li>Tres portales (administración, instructor y estudiante) con tokens y permisos por módulo y por sede.</li>
-          <li>Motor de agendamiento: horarios disponibles, validación de conflictos (instructor, vehículo, aula, alumno), límites de carga y bloqueos en base de datos para evitar reservas duplicadas.</li>
+          <li>Arquitectura multiempresa con los datos de cada cliente separados.</li>
+          <li>Tres portales (administración, instructor y estudiante) con permisos por módulo y por sede.</li>
+          <li>Motor de agendamiento: horarios disponibles, validación de conflictos (instructor, vehículo, aula, alumno), límites de carga y control de reservas duplicadas.</li>
           <li>Disponibilidad recurrente o por fechas, bloqueos por franja y anticipación en horas hábiles según cada sede.</li>
           <li>Reglas de negocio por cliente: reserva y cancelación, multas por inasistencia, suspensión por saldo y flujos de aprobación.</li>
           <li>Módulo académico: cursos teóricos y prácticos, clases recurrentes, exámenes con intentos y reprogramación configurable.</li>
           <li>Facturación y reportes: servicios, paquetes, precios promocionales, pagos y reportes financieros.</li>
-          <li>Superadmin: alta de clientes, monitoreo de migraciones, errores centralizados y sesiones temporales de soporte.</li>
+          <li>Panel de administración para dar de alta clientes y dar soporte.</li>
           <li>Calidad: ~150 tests automatizados, monitoreo en producción y asistente de configuración inicial.</li>
         </ul>
       </div>
