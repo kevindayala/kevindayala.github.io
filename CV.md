@@ -30,7 +30,7 @@ Ingeniero de Sistemas y Desarrollador Web Full-Stack con más de 10 años de exp
 
 Sin vínculo laboral con los clientes; disponible para unirme de tiempo completo a una empresa.
 
-- **LinkCars · [AgendaCEA](https://agendacea.linkcars.co/):** trabajo como independiente para LinkCars en su SaaS multiempresa para escuelas de conducción en Colombia, con más de 1.000 usuarios activos. Backend (Laravel, PostgreSQL), frontend en React, pagos recurrentes con Wompi y CI/CD con GitHub Actions y Docker sobre Hetzner y Coolify.
+- **LinkCars · [AgendaCEA](https://agendacea.linkcars.co/):** trabajo como independiente para LinkCars en su SaaS multiempresa para escuelas de conducción en Colombia, con más de 1.000 usuarios activos. Backend (Laravel, PostgreSQL), frontend en React, pagos recurrentes con Wompi y CI/CD con GitHub Actions y Docker.
 - **Clouwe · [Agentia](https://clouwe.com/agentia):** desarrollo full-stack como independiente para Clouwe de su CRM multiempresa, que atiende leads por WhatsApp con agentes de IA y modelos de lenguaje e integra WooCommerce y Wasi. Hoy lo usan 5 empresas.
 - **Editorial Summa:** plataforma LMS construida desde cero para un grupo editorial de preparación para las pruebas Saber 11. Cliente desde 2020.
 - **Pumplabs (mar. 2021 – may. 2026):** más de 700 landings y sitios de conversión para proyectos cripto, incluidas DApps Web3 en EVM y Solana.
